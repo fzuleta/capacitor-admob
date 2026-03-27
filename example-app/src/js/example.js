@@ -1,4 +1,4 @@
-import { AdMob, BannerAd, InterstitialAd, RewardedAd } from '@capgo/capacitor-admob';
+import { AdMob, BannerAd, InterstitialAd, RewardedAd } from '@ff/capgo-admob';
 
 const ui = {
   start: document.getElementById('startButton'),

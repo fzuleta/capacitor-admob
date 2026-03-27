@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "CapgoCapacitorAdmob",
+    name: "FfCapgoAdmob",
     platforms: [.iOS(.v15)],
     products: [
         .library(
-            name: "CapgoCapacitorAdmob",
+            name: "FfCapgoAdmob",
             targets: ["AdmobPlusPlugin"])
     ],
     dependencies: [

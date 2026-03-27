@@ -11,8 +11,8 @@ let package = Package(
             targets: ["CapApp-SPM"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", from: "8.0.0"),
-        .package(name: "CapgoCapacitorAdmob", path: "../../../node_modules/.bun/@capgo+capacitor-admob@file+../node_modules/@capgo/capacitor-admob")
+        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", exact: "8.0.0"),
+        .package(name: "FfCapgoAdmob", path: "../../../node_modules/.bun/@ff+capgo-admob@file+../node_modules/@ff/capgo-admob")
     ],
     targets: [
         .target(
@@ -20,7 +20,7 @@ let package = Package(
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor-swift-pm"),
                 .product(name: "Cordova", package: "capacitor-swift-pm"),
-                .product(name: "CapgoCapacitorAdmob", package: "CapgoCapacitorAdmob")
+                .product(name: "FfCapgoAdmob", package: "FfCapgoAdmob")
             ]
         )
     ]

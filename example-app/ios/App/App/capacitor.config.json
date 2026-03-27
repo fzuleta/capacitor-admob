@@ -1,0 +1,13 @@
+{
+	"appId": "app.capgo.admob",
+	"appName": "Admob Example",
+	"webDir": "dist",
+	"plugins": {
+		"SplashScreen": {
+			"launchAutoHide": false
+		}
+	},
+	"packageClassList": [
+		"AdmobPlusPlugin"
+	]
+}

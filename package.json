@@ -1,6 +1,6 @@
 {
-  "name": "@capgo/capacitor-admob",
-  "version": "8.0.13",
+  "name": "@ff/capgo-admob",
+  "version": "8.0.14",
   "description": "Capacitor plugin to bridge AdMob SDKs for iOS and Android",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
@@ -13,7 +13,7 @@
     "ios/Sources",
     "ios/Tests",
     "Package.swift",
-    "CapgoCapacitorAdmob.podspec"
+    "FfCapgoAdmob.podspec"
   ],
   "author": "Martin Donadieu <martin@capgo.app>",
   "license": "MPL-2.0",
@@ -25,6 +25,9 @@
     "url": "https://github.com/Cap-go/capacitor-admob/issues"
   },
   "homepage": "https://capgo.app/docs/plugins/admob/",
+  "publishConfig": {
+    "registry": "https://registry.efef.fun:4873/"
+  },
   "keywords": [
     "capacitor",
     "plugin",
@@ -34,7 +37,7 @@
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
-    "verify:ios": "xcodebuild -scheme CapgoCapacitorAdmob -destination generic/platform=iOS",
+    "verify:ios": "xcodebuild -scheme FfCapgoAdmob -destination generic/platform=iOS",
     "verify:android": "cd android && ./gradlew clean build test && cd ..",
     "verify:web": "npm run build",
     "lint": "npm run eslint && npm run prettier -- --check && npm run swiftlint -- lint",
